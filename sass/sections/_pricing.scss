@@ -1,0 +1,179 @@
+@use "../base" as *;
+
+.pricing {
+  padding: 100px 0;
+  background-color: $colorWhite;
+  position: relative;
+
+  // фон под заголовком 
+  &::before {
+    content: "";
+    position: absolute;
+    top: 105px; 
+    left: 50%;
+    transform: translateX(-5%);
+    width: 15%;   
+    height: 110px;
+    background-image: url("../../images/highlight.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    background-attachment: local;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  &__container {
+    position: relative;
+    z-index: 1;
+    width: 85%;
+    max-width: 1440px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  &__title {
+    color: $colorBlack;
+    margin-bottom: 16px;
+  }
+
+  &__subtitle {
+    max-width: 970px;
+    margin: 20px auto 60px auto; 
+    text-align: center;
+  }
+
+  &__cards {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 32px; 
+  }
+
+  &__card {
+    width: 472px;
+    border-radius: 12px;
+    padding: 48px 40px;
+    text-align: left;
+    box-sizing: border-box;
+    background-color: $colorWhite;
+    border: 0.1px solid #e9e7e7;
+
+
+    &--free {
+      height: 780px;
+      margin-top: 40px;
+      border: 1px solid $secondaryColorYellow;
+
+      .pricing__plan,
+      .pricing__price,
+      .pricing__list li {
+        color: $colorBlack;
+      }
+      background-color: $colorWhite;
+    }
+
+    &--organization {
+      height: 780px;
+      margin-top: 40px;
+      border: 1px solid $secondaryColorYellow;
+
+      .pricing__plan,
+      .pricing__price,
+      .pricing__list li {
+        color: $colorBlack;
+      }
+      background-color: $colorWhite;
+    }
+
+    &--personal {
+      display: flex;
+      flex-direction: column;
+      padding-top: 70px;
+      height: 860px;
+      background-color: $colorWhite;
+      
+      li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 14px;
+      line-height: 1.4;
+    }    
+  }
+}
+
+  &__plan {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  &__price {
+    font-size: $H4FontSize;
+    margin-bottom: 30px;
+  }
+
+  &__list {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 40px;
+
+    p {
+      margin-bottom: 25px;
+    }
+
+    li {
+      padding: 10px;
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 14px;
+      line-height: 1.4;
+      gap: 19px;
+
+      &::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 15px;
+        width: 19px;
+        height: 19px;
+        background-image: url(../../images/Icon.png);
+        background-repeat: no-repeat;
+        background-size: contain;
+      }
+    }
+
+  }
+
+  // Кнопки
+  .btn {
+    width: 50%;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: $ParagraphP2MediumFonteSize;
+    line-height: $ParagraphP2MediumLineHeight;
+    padding-top: 18.5px;
+    padding-bottom: 18.5px;
+    cursor: default; 
+    background: transparent;
+    box-shadow: none;
+    transition: none;
+    border: none;
+
+    &--border-yellow {
+      margin-top: -25px;
+      background-color: $colorWhite; // внутри белая
+      color: $colorBlack;
+      border: 2px solid $secondaryColorYellow; // жёлтая рамка
+    }
+
+    &--blue {
+      margin-top: -25px;
+      margin-left: -5px;
+      background-color: $primeryColorLight;
+      color: $colorWhite;
+      border: none;
+    }
+  }
+}

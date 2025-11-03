@@ -1,0 +1,63 @@
+@use "../base/variables" as *;
+
+.header {
+    height: 92px;
+    background-color: $primeryColorDark;
+    &__container {
+        display: flex;
+        align-items: center;
+        height: 92px;
+    }
+
+    &__logo-link {
+        text-decoration: none;
+    }
+    &__logo {
+        width: 191px;
+        height: auto;
+    }
+    &__navigation {
+        margin-left: auto;
+        margin-right: 60px;
+    }
+    &__list {
+        display: flex;
+        gap: 70px;
+        list-style-type: none;
+    }
+    &__item {
+        position: relative;
+        // padding-right: 30px;
+        // &::after {
+        //     content:"";
+        //     position: absolute;
+        //     top: 50%;
+        //     right: 0;
+        //     transform: translate(0, -50%);
+        //     width: 15px;
+        //     height: 6.6px;
+        //     background: url("../../images/arrow-down.png") no-repeat;
+        // }
+    }
+    &__link {
+        color: $colorWhite;
+        text-decoration: none;
+        padding-right: 30px;
+        &::after {
+            content:"";
+            position: absolute;
+            top: 50%;
+            right: 0;
+            transform: translate(0, -50%);
+            width: 15px;
+            height: 6.6px;
+            background: url("../../images/arrow-down.png") no-repeat;
+        }
+    }
+    &__login {
+        margin-right: 24px;
+    }
+    &__try { 
+
+    }
+}

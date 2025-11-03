@@ -1,0 +1,56 @@
+@use "../base" as *;
+
+.btn {
+    padding-left: 40px;
+    padding-right: 40px;
+    font-size: $ParagraphP2MediumFonteSize;
+    line-height: $ParagraphP2MediumLineHeight;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+    &--small {
+        padding-top: 16px;
+        padding-bottom: 16px;
+    }
+
+    &--medium {
+        padding-top: 18.5px;
+        padding-bottom: 18.5px;
+    }
+
+    &--px-small {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    &--yellow {
+        background-color: $secondaryColorYellow;
+        color: $primeryColorDark;
+    }
+
+    &--blue {
+        background-color: $primeryColorLight;
+        color: $colorWhite;
+        margin-left: 0;
+
+        &::after {
+            content:"";
+            background: url("../../images/arrow-left.png") no-repeat;
+        }
+    }
+
+    &--arrow {
+        display: flex;
+        align-items: center;
+        &::after {
+            content:"";
+            display: block;
+            width: 12px;
+            height: 12px;
+            margin-left: 10px;
+            background: url("../../images/arrow-left.png") no-repeat;
+            background-size: cover;
+        }
+    }
+}

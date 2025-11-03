@@ -1,0 +1,63 @@
+@use "../base" as *;
+
+.your-data {
+  // padding-top: 100px;
+  // padding-bottom: 100px;
+  position: relative;
+  background-color: $colorWhite;
+  padding: 140px 0;
+  // overflow: hidden;
+
+  
+
+  &__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    // max-width: 1200px;
+    // margin: 0 auto;
+    z-index: 1;
+    &::before {
+          content: "";
+          display: block;
+          top: -130px;
+          right: 0;
+          transform: translate(-35%, 60%);
+          width: 681px;
+          height: 400px;
+          position: absolute;
+          background-image: url("../../images/Element.png");
+          background-repeat: no-repeat;
+          background-size: 110%;
+          background-position: 50% 60%;
+          z-index: 0;
+        }
+  }
+
+  &__container-info {
+    margin-right: 18px;
+  }
+
+  &__title {
+    color: $colorBlack;
+    position: relative;
+    color: $colorBlack;
+    z-index: 2;
+    background-image: url("../../images/highlight.png");
+    background-repeat: no-repeat;
+    background-size: 45%;
+    background-position: 45% 105%;
+  }
+
+  &__description {
+    width:800px;
+    margin-top: 24px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: $colorBlack;
+  }
+
+  &__get-started {
+    margin-top: 60px;
+  }
+}

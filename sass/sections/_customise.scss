@@ -1,0 +1,45 @@
+@use "../base" as *;
+
+.customise {
+  position: relative;
+  background-color: $primeryColorDark;
+  padding: 140px 0;
+
+  &__container {
+    display: flex;
+    align-items: center;
+  }
+
+  &__container-info {
+    margin-right: 18px;
+  }
+
+  &__container-img {
+    max-width: 686px;
+    width: 100%;
+    height: 479px;
+    background-color: $secondaryColorBlue;
+  }
+
+  &__title {
+    
+    position: relative;
+    color: $colorWhite;
+    z-index: 2;
+    background-image: url("../../images/highlight.png");
+    background-repeat: no-repeat;
+    background-size: 45%;
+    background-position: 50% 93%;
+  }
+
+  &__description {
+    margin-top: 24px;
+    line-height: 1.6;
+    font-size: 18px;
+    color: $colorWhite;
+  }
+
+  &__get-started {
+    margin-top: 60px;
+  }
+}
