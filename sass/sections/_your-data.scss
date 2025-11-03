@@ -1,12 +1,11 @@
 @use "../base" as *;
 
 .your-data {
-  // padding-top: 100px;
-  // padding-bottom: 100px;
+
   position: relative;
   background-color: $colorWhite;
   padding: 140px 0;
-  // overflow: hidden;
+  
 
   
 
@@ -14,8 +13,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    // max-width: 1200px;
-    // margin: 0 auto;
+    
     z-index: 1;
     &::before {
           content: "";
